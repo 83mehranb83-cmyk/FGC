@@ -362,6 +362,11 @@ body{background:radial-gradient(ellipse at 85% 0%,#31492b 0,transparent 35%),#17
  .top .brand .tag{font-size:8px;letter-spacing:1px}
 }
 
+
+/* Blend the white source background into the cream logo badge */
+.top .logo-mark{position:relative;overflow:hidden;background-image:none}
+.top .logo-mark::before{content:"";position:absolute;inset:0;background-image:url("assets/fgc-logo.png");background-repeat:no-repeat;background-position:center top;background-size:100% 143%;mix-blend-mode:multiply}
+
 </style>
 </head>
 <body>
