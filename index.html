@@ -339,10 +339,33 @@ body{background:radial-gradient(ellipse at 85% 0%,#31492b 0,transparent 35%),#17
 .selected-day-heading h3{font-size:14px;color:#e3d19a;margin:0 0 8px}
 .report-calendar-section .section-heading-row h2{margin:0 0 7px!important}
 @media(max-width:520px){.compact-report{padding:11px!important}.report-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.report-metric{padding:8px}.report-calendar{padding:10px}.report-calendar-days{gap:3px}.report-calendar-days button{min-height:47px;border-radius:9px}.report-cal-day-num{font-size:12px}.compact-actions .btn{flex:1}.compact-owner{max-width:55%}}
-\n</style>
+\n
+/* Approved FGC header: emblem at the right, original site title and tagline */
+.top{justify-content:flex-start;align-items:center;padding:18px max(16px,calc((100% - 1080px)/2));}
+.top .brand{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:14px;min-width:0}
+.top .logo-mark{flex:0 0 82px;width:82px;height:82px;border:1px solid #d8c18b;border-radius:16px;background-color:#f7f4e7;background-image:url("assets/fgc-logo.png");background-repeat:no-repeat;background-position:center top;background-size:100% 143%;mix-blend-mode:normal;box-shadow:0 5px 16px #0002}
+.top .brand-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start;text-align:right;gap:5px}
+.top .brand h1{font-size:21px;line-height:1.4;margin:0;color:#f7f5e9}
+.top .brand p{margin:0;color:#e0e9d6;font-size:13px}
+.top .brand .tag{display:block;background:transparent;border:0;border-radius:0;padding:0;margin-top:2px;color:#e8d29b;font-size:10px;letter-spacing:1.8px;white-space:normal}
+@media(max-width:760px){
+ .top{padding:18px 16px}
+ .top .brand{gap:12px}
+ .top .logo-mark{flex-basis:78px;width:78px;height:78px;border-radius:15px}
+ .top .brand h1{font-size:19px}
+ .top .brand p{font-size:12px}
+ .top .brand .tag{font-size:9px;letter-spacing:1.2px}
+}
+@media(max-width:390px){
+ .top .logo-mark{flex-basis:70px;width:70px;height:70px}
+ .top .brand h1{font-size:17px}
+ .top .brand .tag{font-size:8px;letter-spacing:1px}
+}
+
+</style>
 </head>
 <body>
-<header class="top"><div class="brand"><div class="mark">FGC</div><div><h1>گزارش کار روزانه</h1><p>Fared Group Company</p></div></div><div class="tag">FORWARD TO A BETTER TOMORROW</div></header>
+<header class="top"><div class="brand"><div class="mark logo-mark" role="img" aria-label="FGC"></div><div class="brand-copy"><h1>گزارش کار روزانه</h1><p>Fared Group Company</p><div class="tag">FORWARD TO A BETTER TOMORROW</div></div></div></header>
 <button type="button" id="globalHomeButton" class="global-home-button hidden" data-view="home" aria-label="بازگشت به صفحه اصلی">⌂ <span>صفحه اصلی</span></button>
 <main class="wrap">
 
